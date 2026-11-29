@@ -4,10 +4,7 @@ document.getElementById("registerForm").addEventListener("submit", function(e){
   msg.textContent="Заявка на регистрацию принята. Добро пожаловать в GameGram!";
   this.reset();
 });
-document.getElementById("downloadBtn").addEventListener("click", function(e){
-  e.preventDefault();
-  alert("APK-файл пока не подключён. Когда он будет готов, его можно будет привязать к этой кнопке.");
-});
+// Кнопка скачивания APK использует прямую ссылку из index.html.
 document.querySelector(".burger").addEventListener("click",function(){
   const menu=document.querySelector(".menu");
   menu.style.display=menu.style.display==="flex"?"none":"flex";
